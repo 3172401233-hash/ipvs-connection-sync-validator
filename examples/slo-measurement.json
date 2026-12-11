@@ -1,0 +1,10 @@
+{
+  "failover_latency_ms": 180.0,
+  "packets_offered": 1000000,
+  "packets_lost": 30,
+  "baseline_throughput_rps": 555555.5555555555,
+  "hardened_throughput_rps": 523560.20942408376,
+  "baseline_p99_us": 4.392,
+  "hardened_p99_us": 4.752,
+  "_comment": "Deterministic guard-overhead model values. Replace throughput/P99/loss with real iperf3/wrk/kernel telemetry for production acceptance."
+}
